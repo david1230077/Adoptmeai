@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">AdoptMe AI Verbindung</string>
+    <string name="accessibility_description">Optionale Bedienungshilfe für eigene, bewusst gestartete AdoptMe-AI-Steuerungsfunktionen.</string>
+</resources>
